@@ -16,8 +16,6 @@ Busco uma oportunidade de estágio em Engenharia de Software.
 
 ## Código
 
-Dois exemplos simplificados inspirados nos sistemas dos meus projetos.
-
 **Luau · Jurassic Builder**  
 O servidor decide se pode autorizar a construção ao conferir a propriedade do terreno e o saldo do jogador.
 
@@ -33,18 +31,6 @@ local function podeConstruir(jogador, terreno, saldo, custo)
 
     return true
 end
-```
-
-**Python · Controle de estoque**  
-O alerta prioriza produtos esgotados e indica quando o estoque chega ao mínimo.
-
-```python
-def status_estoque(quantidade: int, minimo: int) -> str:
-    if quantidade == 0:
-        return "esgotado"
-    if quantidade <= minimo:
-        return "estoque baixo"
-    return "disponível"
 ```
 
 ## Tecnologias
