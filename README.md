@@ -45,12 +45,9 @@ end
 ## Atividade no GitHub
 
 <p>
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gusuriya&amp;theme=github_dark" alt="Estrelas, commits, pull requests e issues">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gusuriya&amp;theme=github_dark" alt="Linguagens nos repositórios públicos">
-</p>
-<p>
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gusuriya&amp;theme=github_dark&amp;utcOffset=-3" alt="Horários dos commits no fuso de Brasília">
-  <img width="48%" src="https://streak-stats.demolab.com?user=gusuriya&amp;theme=github-dark-blue&amp;hide_border=true" alt="Contribuições e sequência de dias ativos">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gusuriya&amp;theme=github_dark" alt="Estrelas, commits, pull requests e issues">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gusuriya&amp;theme=github_dark&amp;utcOffset=-3" alt="Horários dos commits no fuso de Brasília">
+  <img width="32%" src="https://streak-stats.demolab.com?user=gusuriya&amp;theme=github-dark-blue&amp;hide_border=true" alt="Contribuições e sequência de dias ativos">
 </p>
 
 <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gusuriya&amp;theme=github_dark" alt="Histórico anual de contribuições">
