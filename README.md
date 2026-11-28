@@ -13,7 +13,6 @@ Busco uma oportunidade de estágio em Engenharia de Software.
 | **Hipernova** | Aplicativo para Windows com salas de voz, vídeo, compartilhamento de tela e chat. [Página do projeto](https://github.com/gusuriya/Hipernova-Downloads) |
 | **Jurassic Builder** | Tycoon no Roblox em que o jogador explora, choca ovos e expande seu parque. Trabalho com construção, economia e persistência do progresso. |
 | **ModPort Studio** | Ferramenta desktop para analisar compatibilidade e aplicar transformações parciais e revisáveis em mods do Minecraft Forge. |
-| **Sapeca Kids SystemOS** | Sistema local de estoque para uma loja de produtos infantis, com cadastro, alertas de estoque e cálculo de custo por fralda. |
 
 ## Código
 
@@ -36,7 +35,7 @@ local function podeConstruir(jogador, terreno, saldo, custo)
 end
 ```
 
-**Python · Sapeca Kids SystemOS**  
+**Python · Controle de estoque**  
 O alerta prioriza produtos esgotados e indica quando o estoque chega ao mínimo.
 
 ```python
