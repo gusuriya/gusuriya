@@ -1,37 +1,8 @@
 # Gustavo Alves
 
-**Estudante de Ciência da Computação · Desenvolvimento de software e jogos**
+**Estudante de Ciência da Computação ·  Programador BackEnd**
 
-Crio aplicativos desktop e sistemas para jogos. No **Hipernova**, trabalho com comunicação em tempo real. No **Jurassic Builder**, desenvolvo o ciclo de construção, exploração e progressão de um parque de dinossauros no Roblox.
 
-Busco uma oportunidade de estágio em Engenharia de Software.
-
-## Projetos
-
-| Projeto | O que estou construindo |
-| :--- | :--- |
-| **Hipernova** | Aplicativo para Windows com salas de voz, vídeo, compartilhamento de tela e chat. [Página do projeto](https://github.com/gusuriya/Hipernova-Downloads) |
-| **Jurassic Builder** | Tycoon no Roblox em que o jogador explora, choca ovos e expande seu parque. Trabalho com construção, economia e persistência do progresso. |
-| **ModPort Studio** | Ferramenta desktop para analisar compatibilidade e aplicar transformações parciais e revisáveis em mods do Minecraft Forge. |
-
-## Código
-
-**Luau · Jurassic Builder**  
-O servidor decide se pode autorizar a construção ao conferir a propriedade do terreno e o saldo do jogador.
-
-```lua
-local function podeConstruir(jogador, terreno, saldo, custo)
-    if terreno:GetAttribute("OwnerUserId") ~= jogador.UserId then
-        return false, "Este terreno pertence a outro jogador."
-    end
-
-    if saldo < custo then
-        return false, "Saldo insuficiente."
-    end
-
-    return true
-end
-```
 
 ## Tecnologias
 
